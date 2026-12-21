@@ -6,3 +6,11 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 .family-details{margin:20px auto 12px;text-align:center}.family-details>p:last-child{font-size:18px;margin-top:6px}.family-details strong{font-weight:600}
+.families {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 2rem;
+  max-width: 42rem;
+  margin: auto;
+}

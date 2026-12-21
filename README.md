@@ -13,7 +13,7 @@ Mở http://localhost:3000. Giao diện nằm trong `public/`, sử dụng 10 �
 - Hai ngày dương lịch giữ theo yêu cầu: 23/12/2026 và 25/12/2026.
 - Âm lịch tạm giữ nguyên lời cung cấp: 16/11 và 17/11 năm Bính Ngọ. Hai cặp ngày chưa được xác nhận, vì khoảng cách dương lịch 2 ngày nhưng âm lịch chỉ 1 ngày.
 - Chưa có giờ và loại nghi lễ cho từng ngày, nên không tự đặt giờ hoặc gán nhà trai/nhà gái.
-- Bố cô dâu: Ông Hoàng Văn Giang. Các tên phụ huynh khác chưa được cung cấp.
+- Bố chú rể: Ông Nguyễn Xuân Lập. Bố cô dâu: Ông Hoàng Văn Giang.
 - Bản đồ dùng tìm kiếm địa chỉ, chưa phải ghim chính xác tư gia. Có thể thay URL trong `public/index.html` khi có ghim.
 
 ## Phản hồi tham dự
