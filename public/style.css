@@ -14,3 +14,14 @@
   max-width: 42rem;
   margin: auto;
 }
+
+/* Portrait prints keep the full frame, including the top of each head. */
+.p4 img, .p5 img {
+  object-fit: contain;
+  background: #fffdf8;
+}
+.filmstrip img {
+  height: auto;
+  aspect-ratio: 5 / 7;
+  object-fit: contain;
+}
