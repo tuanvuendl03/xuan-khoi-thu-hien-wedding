@@ -17,6 +17,12 @@ lightbox.querySelector('.prev-photo').addEventListener('click',()=>showPhoto(cur
 lightbox.querySelector('.next-photo').addEventListener('click',()=>showPhoto(currentPhoto+1));
 document.addEventListener('keydown',e=>{if(lightbox.open){if(e.key==='ArrowLeft')showPhoto(currentPhoto-1);if(e.key==='ArrowRight')showPhoto(currentPhoto+1);}});
 const form=document.querySelector('#rsvp-form');
+if (location.hostname.endsWith('.github.io')) {
+  form.hidden = true;
+  const note = document.createElement('p');
+  note.textContent = 'Bạn nhắn trực tiếp cho Khôi hoặc Hiền để báo ngày đến và số người tham dự nhé. Hẹn gặp bạn trong ngày vui!';
+  form.before(note);
+}
 const status=document.querySelector('#form-status');
 form.addEventListener('change',()=>{const absent=form.elements.attendance.value==='no';form.elements.guests.disabled=absent;form.elements.date.disabled=absent;});
 form.addEventListener('submit',async e=>{
